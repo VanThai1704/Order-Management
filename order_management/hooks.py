@@ -1,0 +1,6 @@
+app_name = "order_management"
+app_title = "Order Management"
+app_publisher = "Developer"
+app_description = "App quản lý đơn hàng và báo cáo doanh thu theo ngày"
+app_email = "dev@example.com"
+app_license = "mit"
